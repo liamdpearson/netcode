@@ -62,7 +62,7 @@ int main() {
         return 0;
     }
     
-    printf("IPV4: ");
+    printf("Other ipv4: ");
     unsigned short port = 30000;
     unsigned int a, b, c, d;
     scanf("%d.%d.%d.%d", &a, &b, &c, &d);
@@ -70,12 +70,17 @@ int main() {
     unsigned int addr = (a << 24) | (b << 16) |
                         (c << 8 ) | d;
 
-    struct sockaddr_in address;
-    address.sin_family = AF_INET;
-    address.sin_addr.s_addr = htonl(addr);
-    address.sin_port = htons((unsigned short) port);
+    struct sockaddr_in this;
+    this.sin_family = AF_INET;
+    this.sin_addr.s_addr = htonl(INADDR_ANY);
+    this.sin_port = htons((unsigned short) port);
 
-    if (bind(handle, (const struct sockaddr*) &address, sizeof(struct sockaddr_in)) < 0) {
+    struct sockaddr_in other;
+    other.sin_family = AF_INET;
+    other.sin_addr.s_addr = htonl(addr);
+    other.sin_port = htons((unsigned short) port);
+
+    if (bind(handle, (const struct sockaddr*) &this, sizeof(struct sockaddr_in)) < 0) {
         printf("Failed to bind socket\n");
         return 0;
     }
@@ -113,7 +118,7 @@ int main() {
         }
 
         int sent_bytes = sendto(handle, (const char*)packet_data,
-                                packet_size, 0, (struct sockaddr*)&address,
+                                packet_size, 0, (struct sockaddr*)&other,
                                 sizeof(struct sockaddr_in));
         
         if (sent_bytes != (int)packet_size) {
@@ -134,7 +139,7 @@ int main() {
                              0, (struct sockaddr*)&from, &fromLength);
 
         if (bytes <= 0)
-            break;
+            continue;
 
         if (recv_packet[0] != '\0') printf("Other: %s\n", recv_packet);
     }
