@@ -69,6 +69,8 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/smmintrin.h \
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdarg.h \
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdbool.h \
+  C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stddef.h \
+  C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdint.h \
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/tbmintrin.h \
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/tmmintrin.h \
   C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/vaesintrin.h \
@@ -124,6 +126,7 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/handleapi.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/heapapi.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/imm.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/in6addr.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/inaddr.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/interlockedapi.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/ioapiset.h \
@@ -138,6 +141,7 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/minwinbase.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/minwindef.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/mmsystem.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/mstcpip.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/msxml.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/namedpipeapi.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/namespaceapi.h \
@@ -164,7 +168,6 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ws1_undef.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h \
-  C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_xmitfile.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/pshpack1.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/pshpack2.h \
@@ -195,6 +198,8 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/shellapi.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/specstrings.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdarg.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/stddef.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdint.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdio.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdlib.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/stralign.h \
@@ -240,6 +245,8 @@ CMakeFiles/app.dir/src/main.c.obj: C:/Users/liamd/coding/current/netcode/src/mai
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/wnnc.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/wow64apiset.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2def.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2ipdef.h \
+  C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2tcpip.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypes.h \
   C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypesbase.h
 
@@ -336,6 +343,8 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/wnnc.h:
 
 C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/avx512pfintrin.h:
 
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/stddef.h:
+
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/fileapi.h:
 
 C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/fxsrintrin.h:
@@ -425,6 +434,10 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/_bsd_types.h:
 C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/smmintrin.h:
 
 C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdarg.h:
+
+C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stddef.h:
+
+C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdint.h:
 
 C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/tbmintrin.h:
 
@@ -532,6 +545,8 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/handleapi.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/heapapi.h:
 
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/in6addr.h:
+
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/inaddr.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/interlockedapi.h:
@@ -555,6 +570,8 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/servprov.h:
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/minwinbase.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/mmsystem.h:
+
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/mstcpip.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/msxml.h:
 
@@ -601,8 +618,6 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ws1_undef.h:
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h:
-
-C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_xmitfile.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h:
 
@@ -659,6 +674,8 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/securitybaseapi.h:
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/shellapi.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdarg.h:
+
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdint.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdio.h:
 
@@ -723,5 +740,9 @@ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winver.h:
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/wow64apiset.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2def.h:
+
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2ipdef.h:
+
+C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2tcpip.h:
 
 C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypesbase.h:

@@ -1,4 +1,3 @@
-#include <winscard.h>
 #define PLATFORM_WINDOWS 1
 #define PLATFORM_MAC 2
 #define PLATFORM_UNIX 3
@@ -27,7 +26,9 @@
 
 
 #include <stdbool.h>
+#include <stdint.h>
 #include <stdio.h>
+#include <ws2tcpip.h>
 
 
 bool InitializeSockets()
@@ -61,13 +62,21 @@ int main() {
         return 0;
     }
 
+    unsigned short port = 30000;
+    unsigned int a, b, c, d;
+    scanf("%d.%d.%d.%d", &a, &b, &c, &d);
+
+    unsigned int addr = (a << 24) | (b << 16) |
+                        (c << 8 ) | d;
+
     struct sockaddr_in address;
     address.sin_family = AF_INET;
-    address.sin_addr.s_addr = INADDR_ANY;
-    address.sin_port = htons((unsigned short) 0);
+    address.sin_addr.s_addr = htonl(addr);
+    address.sin_port = htons((unsigned short) port);
 
     if (bind(handle, (const struct sockaddr*) &address, sizeof(struct sockaddr_in)) < 0) {
         printf("Failed to bind socket\n");
+        return 0;
     }
 
     #if PLATFORM == PLATFORM_MAC || \
@@ -89,5 +98,47 @@ int main() {
 
     #endif
 
+    unsigned int packet_size = 256;
+
+    while (true) {
+        char packet_data[packet_size];
+
+        if (fgets(packet_data, sizeof(packet_data), stdin) != NULL) {
+
+            packet_data[strcspn(packet_data, "\n")] = '\0'; 
+
+            if (strcmp(packet_data, "exit") == 0)
+                break;
+        }
+
+        int sent_bytes = sendto(handle, (const char*)packet_data,
+                                packet_size, 0, (struct sockaddr*)&address,
+                                sizeof(struct sockaddr_in));
+        
+        if (sent_bytes != (int)packet_size) {
+            printf("Failed to send packet '%s' size should be %i\n", packet_data, sent_bytes);
+            return 0;
+        }
+        
+        unsigned char recv_packet[packet_size];
+
+        #if PLATFORM == PLATFORM_WINDOWS
+        typedef int socklen_t;
+        #endif
+
+        struct sockaddr_in from;
+        socklen_t fromLength = sizeof(from);
+
+        int bytes = recvfrom(handle, (char*)recv_packet, sizeof(recv_packet),
+                             0, (struct sockaddr*)&from, &fromLength);
+
+        if (bytes <= 0)
+            break;
+
+        printf("Other: %s\n", recv_packet);
+    }
+
     ShutdownSockets();
+    
+    return 0;
 }

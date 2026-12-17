@@ -1,15 +1,13 @@
 CMakeFiles/app.dir/src/main.c.obj: \
  C:\Users\liamd\coding\current\netcode\src\main.c \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/winscard.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsock2.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/_mingw_unicode.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypes.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpc.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/windows.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/_mingw.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/_mingw_mac.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/_mingw_secapi.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/vadefs.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/windows.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/sdkddkver.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/excpt.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/crtdefs.h \
@@ -182,6 +180,7 @@ CMakeFiles/app.dir/src/main.c.obj: \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/lzexpand.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/mmsystem.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/nb30.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpc.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcdce.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcdcep.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcnsi.h \
@@ -190,28 +189,18 @@ CMakeFiles/app.dir/src/main.c.obj: \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/shellapi.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/winperf.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsock.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/_timeval.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/_bsd_types.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/inaddr.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_socket_types.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_fd_types.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ip_types.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ip_mreq1.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_xmitfile.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/wincrypt.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/bcrypt.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/ncrypt.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/dpapi.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/winefs.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/winspool.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/prsht.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/ole2.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/objbase.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winscard.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypes.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcndr.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcnsip.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/rpcsal.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/ole2.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/objbase.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/combaseapi.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/wtypesbase.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/unknwnbase.h \
@@ -226,21 +215,39 @@ CMakeFiles/app.dir/src/main.c.obj: \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/oaidl.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/propidl.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/oleauto.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winioctl.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsmcrd.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/winspool.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/prsht.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/commdlg.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/stralign.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/sec_api/stralign_s.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsvc.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/mcx.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/imm.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/winioctl.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsmcrd.h \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/winsock2.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ws1_undef.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/_timeval.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/_bsd_types.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/inaddr.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_socket_types.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_fd_types.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ip_types.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2def.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/qos.h \
  C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdbool.h \
+ C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stdint.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdint.h \
+ C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/10.3.0/include/stddef.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/stddef.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/stdio.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/_mingw_off_t.h \
  C:/TDM-GCC-64/x86_64-w64-mingw32/include/swprintf.inl \
- C:/TDM-GCC-64/x86_64-w64-mingw32/include/sec_api/stdio_s.h
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2tcpip.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/ws2ipdef.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/in6addr.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/psdk_inc/_ip_mreq1.h \
+ C:/TDM-GCC-64/x86_64-w64-mingw32/include/mstcpip.h
