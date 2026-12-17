@@ -1,8 +1,0 @@
-[
-{
-  "directory": "C:/Users/liamd/coding/current/netcode/build",
-  "command": "C:\\TDM-GCC-64\\bin\\gcc.exe   -std=gnu11 -Wall -Wextra -o CMakeFiles\\app.dir\\src\\main.c.obj -c C:\\Users\\liamd\\coding\\current\\netcode\\src\\main.c",
-  "file": "C:/Users/liamd/coding/current/netcode/src/main.c",
-  "output": "CMakeFiles/app.dir/src/main.c.obj"
-}
-]
