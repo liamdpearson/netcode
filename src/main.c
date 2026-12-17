@@ -61,7 +61,8 @@ int main() {
         printf("Failed to create socket\n");
         return 0;
     }
-
+    
+    printf("IPV4: ");
     unsigned short port = 30000;
     unsigned int a, b, c, d;
     scanf("%d.%d.%d.%d", &a, &b, &c, &d);
@@ -135,7 +136,7 @@ int main() {
         if (bytes <= 0)
             break;
 
-        printf("Other: %s\n", recv_packet);
+        if (recv_packet[0] != '\0') printf("Other: %s\n", recv_packet);
     }
 
     ShutdownSockets();
