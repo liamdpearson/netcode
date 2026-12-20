@@ -14,6 +14,7 @@
 #if PLATFORM == PLATFORM_WINDOWS
 
     #include <winsock2.h>
+    #include <ws2tcpip.h>
 
 #elif PLATFORM == PLATFORM_MAC || \
       PLATFORM == PLATFORM_UNIX
@@ -28,7 +29,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 #include <stdio.h>
-#include <ws2tcpip.h>
+#include <string.h>
 
 
 bool InitializeSockets()
